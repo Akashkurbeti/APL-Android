@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:stretchColumns="*"
+    android:background="#FFFDE7"
+    android:padding="16dp">
+
+    <TableRow android:background="#FFC107">
+        <TextView
+            android:text="Name"
+            android:textStyle="bold"
+            android:padding="10dp"/>
+        <TextView
+            android:text="Marks"
+            android:textStyle="bold"
+            android:padding="10dp"/>
+    </TableRow>
+
+    <TableRow android:background="#FFECB3">
+        <TextView android:text="Akash" android:padding="10dp"/>
+        <TextView android:text="85" android:padding="10dp"/>
+    </TableRow>
+
+    <TableRow android:background="#FFE082">
+        <TextView android:text="Rahul" android:padding="10dp"/>
+        <TextView android:text="78" android:padding="10dp"/>
+    </TableRow>
+
+    <TableRow android:background="#FFD54F">
+        <TextView android:text="vaibhav" android:padding="10dp"/>
+        <TextView android:text="90" android:padding="10dp"/>
+    </TableRow>
+
+</TableLayout>
